@@ -55,8 +55,8 @@ github.com/lestrrat-go/httpcc v1.0.1 h1:ydWCStUeJLkpYyjLDHihupbn2tYmZ7m22BGkcvZZ
 github.com/lestrrat-go/httpcc v1.0.1/go.mod h1:qiltp3Mt56+55GPVCbTdM9MlqhvzyuL6W/NMDA8vA5E=
 github.com/lestrrat-go/httprc/v3 v3.0.6 h1:4FpLQ18KK/ypPbVU3NLWJNRvH3kcYiqKqWfKGqNWxxI=
 github.com/lestrrat-go/httprc/v3 v3.0.6/go.mod h1:mSMtkZW92Z98M5YoNNztbRGxbXHql7tSitCvaxvo9l0=
-github.com/lestrrat-go/jwx/v3 v3.5.1 h1:/uhYM2ZDaX77u3hz5Et7fMpeByppzqNvzMno53wC+Ds=
-github.com/lestrrat-go/jwx/v3 v3.5.1/go.mod h1:mzfcBCmZLHWNnQ1ae6CpVQfNZmW7A4K/HoisUutp4tc=
+github.com/lestrrat-go/jwx/v3 v3.5.2 h1:6WwjeT4IpdFlDFYJ4IEFWtSNZ5nvpwhlEhf53BmjXTI=
+github.com/lestrrat-go/jwx/v3 v3.5.2/go.mod h1:mzfcBCmZLHWNnQ1ae6CpVQfNZmW7A4K/HoisUutp4tc=
 github.com/lestrrat-go/option/v2 v2.0.0 h1:XxrcaJESE1fokHy3FpaQ/cXW8ZsIdWcdFzzLOcID3Ss=
 github.com/lestrrat-go/option/v2 v2.0.0/go.mod h1:oSySsmzMoR0iRzCDCaUfsCzxQHUEuhOViQObyy7S6Vg=
 github.com/muhlemmer/gu v0.3.1 h1:7EAqmFrW7n3hETvuAdmFmn4hS8W+z3LgKtrnow+YzNM=
@@ -65,8 +65,8 @@ github.com/muhlemmer/httpforwarded v0.1.0 h1:x4DLrzXdliq8mprgUMR0olDvHGkou5BJsK/
 github.com/muhlemmer/httpforwarded v0.1.0/go.mod h1:yo9czKedo2pdZhoXe+yDkGVbU0TJ0q9oQ90BVoDEtw0=
 github.com/openpubkey/openpubkey v0.30.1 h1:X97QuksrbHmI2e3k0il7re9gOWUjmjtXqQAMZC4u5b0=
 github.com/openpubkey/openpubkey v0.30.1/go.mod h1:ZNVh+S0JnKCqn33bNkgUI1VpuomGv2v5GV9HCsjOZDQ=
-github.com/openpubkey/opkssh v0.20.0 h1:XBYtBbplxjDyBjqV4kD2Dz9imyw9yt1G7PBORC1jZTQ=
-github.com/openpubkey/opkssh v0.20.0/go.mod h1:9pvhAVYODQ1CpI/pui0kgjXkH5Lju8gNhUonSG2dIYI=
+github.com/openpubkey/opkssh v0.21.0 h1:bES2oWiQpqZIEOzIznblpoHpa069Xz8B0bajYL7N2GI=
+github.com/openpubkey/opkssh v0.21.0/go.mod h1:sx83VMkWRx6ofm+TB8BZhCOINlH7wDZZfElf452x9r0=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0tI/otEQ=
 github.com/rogpeppe/go-internal v1.14.1/go.mod h1:MaRKkUm5W0goXpeCfT7UZI6fk/L7L7so1lCWt35ZSgc=
